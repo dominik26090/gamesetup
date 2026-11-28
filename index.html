@@ -2,347 +2,609 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d16">
+  <title>KRYVEX – Gaming Equipment</title>
+  <meta name="description" content="Entdecke Gaming-Equipment, Zubehör und Inspiration für dein perfektes Setup bei KRYVEX.">
 
-<title>KRYVEX – Gaming & Hardware</title>
-<meta name="description" content="KRYVEX: Gaming-Hardware, Setup-Guides und verständliche Technik-Ratgeber.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --panel2: #172235;
+      --blue: #39aaff;
+      --text: #f5f8ff;
+      --muted: #9aa8bc;
+    }
 
-html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #080d18;
-    color: #f4f7ff;
-    line-height: 1.7;
-}
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
 
-header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background: #0c1527;
-    border-bottom: 1px solid #203653;
-    padding: 18px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-.logo {
-    color: #48ddff;
-    font-size: 27px;
-    font-weight: 900;
-    letter-spacing: 3px;
-}
+    button, input {
+      font: inherit;
+    }
 
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-}
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
 
-nav a {
-    color: #dce8f8;
-    text-decoration: none;
-    font-size: 14px;
-}
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(9,13,22,.94);
+      border-bottom: 1px solid #202b3d;
+      backdrop-filter: blur(14px);
+    }
 
-nav a:hover { color: #48ddff; }
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
 
-.hero {
-    min-height: 540px;
-    padding: 120px 8%;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background:
-        radial-gradient(ellipse at 50% 40%, #153b60 0%, #0b172b 45%, #080d18 80%);
-}
+    .logo {
+      font-size: 29px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
 
-.tag {
-    color: #48ddff;
-    border: 1px solid #28617b;
-    border-radius: 30px;
-    padding: 6px 16px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-}
+    .logo span {
+      color: var(--blue);
+    }
 
-.hero h1 {
-    font-size: clamp(38px, 7vw, 68px);
-    line-height: 1.1;
-    letter-spacing: 2px;
-    margin-bottom: 24px;
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      color: #d3dbea;
+    }
 
-.hero h1 span { color: #48ddff; }
+    .nav-links a:hover {
+      color: var(--blue);
+    }
 
-.hero p {
-    max-width: 650px;
-    color: #b6c6dc;
-    font-size: 17px;
-}
+    .cart {
+      border: 1px solid #33445d;
+      border-radius: 9px;
+      padding: 9px 14px;
+      color: white;
+      background: transparent;
+    }
 
-.button {
-    display: inline-block;
-    margin-top: 32px;
-    padding: 14px 28px;
-    background: #48ddff;
-    color: #07101e;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 7px;
-    transition: 0.2s;
-}
+    .hero {
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(7,12,22,.98) 0%, rgba(7,12,22,.84) 48%, rgba(7,12,22,.2) 100%),
+        url("https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1800&q=85") center/cover;
+    }
 
-.button:hover {
-    background: #a0efff;
-    transform: translateY(-3px);
-}
+    .hero-content {
+      max-width: 650px;
+      padding: 80px 0;
+    }
 
-section { padding: 75px 8%; }
+    .eyebrow {
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
 
-.section-title {
-    font-size: 31px;
-    margin-bottom: 12px;
-}
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
 
-.section-description {
-    color: #aabbd2;
-    margin-bottom: 35px;
-    max-width: 700px;
-}
+    h1 span {
+      color: var(--blue);
+    }
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
-}
+    .hero p {
+      max-width: 490px;
+      color: #c1ccdc;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
 
-.card {
-    background: #101d32;
-    border: 1px solid #233d5b;
-    border-radius: 12px;
-    padding: 27px;
-    transition: 0.25s;
-}
+    .primary-btn {
+      display: inline-block;
+      background: var(--blue);
+      color: #06101d;
+      padding: 14px 25px;
+      border-radius: 8px;
+      font-weight: 800;
+      transition: .2s;
+    }
 
-.card:hover {
-    transform: translateY(-5px);
-    border-color: #48ddff;
-}
+    .primary-btn:hover {
+      background: #75c5ff;
+      transform: translateY(-2px);
+    }
 
-.icon {
-    font-size: 36px;
-    margin-bottom: 13px;
-}
+    section {
+      padding: 75px 0;
+    }
 
-.card h3 {
-    color: #48ddff;
-    font-size: 19px;
-    margin-bottom: 10px;
-}
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
 
-.card p {
-    color: #b5c3d7;
-    font-size: 14px;
-}
+    .section-heading h2 {
+      font-size: clamp(27px, 4vw, 38px);
+    }
 
-.card a {
-    display: inline-block;
-    margin-top: 17px;
-    color: #48ddff;
-    text-decoration: none;
-    font-weight: bold;
-}
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+    }
 
-.guides { background: #0d1728; }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
 
-.about {
-    text-align: center;
-    background: #101d32;
-}
+    .category {
+      min-height: 190px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      border-radius: 13px;
+      border: 1px solid #26354b;
+      background: linear-gradient(145deg, #1a2c45, #101725);
+      transition: .2s;
+    }
 
-.about p {
-    max-width: 750px;
-    margin: auto;
-    color: #b5c3d7;
-}
+    .category:hover {
+      border-color: var(--blue);
+      transform: translateY(-4px);
+    }
 
-footer {
-    text-align: center;
-    padding: 45px 8%;
-    background: #050912;
-    border-top: 1px solid #203653;
-}
+    .category .symbol {
+      font-size: 35px;
+      margin-bottom: auto;
+    }
 
-footer p {
-    color: #8fa2bd;
-    font-size: 13px;
-    margin-top: 10px;
-}
+    .category h3 {
+      font-size: 19px;
+    }
 
-@media(max-width: 600px) {
-    header { justify-content: center; }
-    nav { justify-content: center; gap: 15px; }
-    .hero { padding: 90px 7%; }
-    section { padding: 60px 7%; }
-}
-</style>
+    .category p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .products {
+      background: #0d1320;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .product {
+      background: var(--panel);
+      border: 1px solid #26354b;
+      border-radius: 13px;
+      overflow: hidden;
+      transition: .2s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      border-color: var(--blue);
+    }
+
+    .product img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: #182337;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-tag {
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .product h3 {
+      font-size: 19px;
+      margin: 7px 0;
+    }
+
+    .product p {
+      color: var(--muted);
+      font-size: 13px;
+      min-height: 42px;
+    }
+
+    .product-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .price {
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .product-btn {
+      background: #203d5d;
+      color: #d8edff;
+      border: 1px solid #35618d;
+      padding: 9px 13px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .product-btn:hover {
+      background: #2b5b89;
+    }
+
+    .about-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+      background: var(--panel);
+      border: 1px solid #26354b;
+      padding: 35px;
+      border-radius: 16px;
+    }
+
+    .about-box h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .about-box p {
+      color: var(--muted);
+    }
+
+    .about-art {
+      min-height: 240px;
+      border-radius: 12px;
+      background:
+        linear-gradient(135deg, rgba(15,35,60,.2), rgba(15,35,60,.6)),
+        url("https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=1000&q=80") center/cover;
+    }
+
+    .newsletter {
+      text-align: center;
+      background: linear-gradient(135deg, #10243b, #101827);
+      border: 1px solid #294866;
+      border-radius: 16px;
+      padding: 45px 20px;
+    }
+
+    .newsletter p {
+      color: var(--muted);
+      margin: 10px 0 22px;
+    }
+
+    .newsletter input {
+      width: min(320px, 65%);
+      padding: 13px;
+      border-radius: 7px;
+      border: 1px solid #43546b;
+      background: #0b1220;
+      color: white;
+    }
+
+    .newsletter button {
+      padding: 13px 18px;
+      border: none;
+      border-radius: 7px;
+      background: var(--blue);
+      color: #06101d;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      border-top: 1px solid #26354b;
+      padding: 35px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    footer a:hover {
+      color: var(--blue);
+    }
+
+    @media (max-width: 760px) {
+      .nav-links {
+        gap: 12px;
+        font-size: 12px;
+      }
+
+      .nav-links a:nth-child(2) {
+        display: none;
+      }
+
+      .categories {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-box {
+        grid-template-columns: 1fr;
+        padding: 22px;
+      }
+
+      .hero {
+        min-height: 510px;
+        background-position: 58% center;
+      }
+
+      .section-heading {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .logo {
+        font-size: 23px;
+      }
+
+      .cart {
+        padding: 7px 9px;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .nav-links {
+        gap: 8px;
+      }
+
+      .nav-links a:nth-child(3) {
+        display: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-    <div class="logo">KRYVEX</div>
-
+  <div class="container">
     <nav>
-        <a href="#start">Start</a>
+      <a class="logo" href="#">KRYVEX<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#shop">Shop</a>
         <a href="#kategorien">Kategorien</a>
-        <a href="#ratgeber">Ratgeber</a>
-        <a href="#about">Über uns</a>
+        <a href="#ueber-uns">Über uns</a>
+      </div>
+
+      <button class="cart" type="button" aria-label="Warenkorb">
+        🛒 <span id="cart-count">0</span>
+      </button>
     </nav>
+  </div>
 </header>
 
 <main>
 
-<section class="hero" id="start">
-    <div class="tag">GAMING · HARDWARE · TECHNOLOGY</div>
-
-    <h1>
-        UPGRADE YOUR<br>
-        <span>GAME.</span>
-    </h1>
-
-    <p>
-        Willkommen bei KRYVEX. Entdecke Gaming-Hardware,
-        verständliche Technik-Guides und hilfreiche
-        Informationen für dein perfektes Gaming-Setup.
-    </p>
-
-    <a href="#kategorien" class="button">ENTDECKE KRYVEX</a>
-</section>
-
-<section id="kategorien">
-    <h2 class="section-title">Entdecke unsere Kategorien</h2>
-
-    <p class="section-description">
-        Alles rund um Gaming-Equipment und moderne Hardware.
-    </p>
-
-    <div class="grid">
-
-        <div class="card">
-            <div class="icon">🖱️</div>
-            <h3>Gaming-Mäuse</h3>
-            <p>Sensoren, DPI, Gewicht und wichtige Kaufkriterien verständlich erklärt.</p>
-            <a href="#ratgeber">Mehr erfahren →</a>
-        </div>
-
-        <div class="card">
-            <div class="icon">⌨️</div>
-            <h3>Tastaturen</h3>
-            <p>Mechanische Tastaturen, Switches und verschiedene Bauarten kennenlernen.</p>
-            <a href="#ratgeber">Mehr erfahren →</a>
-        </div>
-
-        <div class="card">
-            <div class="icon">🎧</div>
-            <h3>Headsets</h3>
-            <p>Sound, Mikrofone und Tragekomfort bei Gaming-Headsets verstehen.</p>
-            <a href="#ratgeber">Mehr erfahren →</a>
-        </div>
-
-        <div class="card">
-            <div class="icon">🖥️</div>
-            <h3>Monitore</h3>
-            <p>Hz, Auflösung und Reaktionszeit einfach erklärt.</p>
-            <a href="#ratgeber">Mehr erfahren →</a>
-        </div>
-
-        <div class="card">
-            <div class="icon">💻</div>
-            <h3>Gaming-PCs</h3>
-            <p>Grafikkarten, Prozessoren und Arbeitsspeicher kennenlernen.</p>
-            <a href="#ratgeber">Mehr erfahren →</a>
-        </div>
-
-        <div class="card">
-            <div class="icon">🪑</div>
-            <h3>Gaming-Setups</h3>
-            <p>Ideen und Informationen für deinen Gaming-Platz.</p>
-            <a href="#ratgeber">Mehr erfahren →</a>
-        </div>
-
+  <div class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">KRYVEX Gaming Store</div>
+        <h1>YOUR SETUP.<br><span>YOUR RULES.</span></h1>
+        <p>
+          Entdecke Gaming-Equipment, das dein Setup auf das nächste Level bringt.
+          Finde Zubehör für dein persönliches Gaming-Erlebnis.
+        </p>
+        <a href="#shop" class="primary-btn">SHOP ENTDECKEN →</a>
+      </div>
     </div>
-</section>
+  </div>
 
-<section class="guides" id="ratgeber">
-    <h2 class="section-title">Gaming-Wissen</h2>
-
-    <p class="section-description">
-        Technik verstehen statt nur technische Begriffe lesen.
-    </p>
-
-    <div class="grid">
-
-        <div class="card">
-            <div class="icon">⚡</div>
-            <h3>Was bedeutet Hz?</h3>
-            <p>Was unterscheidet 60 Hz, 144 Hz und 240 Hz bei Monitoren?</p>
+  <section id="kategorien">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Finde dein Equipment</div>
+          <h2>SHOP BY CATEGORY</h2>
         </div>
+        <p>Alles für dein perfektes Gaming-Setup.</p>
+      </div>
 
-        <div class="card">
-            <div class="icon">🎯</div>
-            <h3>Was ist DPI?</h3>
-            <p>Wie funktioniert die Empfindlichkeit einer Gaming-Maus?</p>
-        </div>
+      <div class="categories">
+        <a class="category" href="#shop">
+          <div class="symbol">🖱️</div>
+          <h3>Gaming-Mäuse</h3>
+          <p>Präzision für jeden Move</p>
+        </a>
 
-        <div class="card">
-            <div class="icon">🚀</div>
-            <h3>Was macht eine GPU?</h3>
-            <p>Welche Aufgaben übernimmt eine Grafikkarte im Gaming-PC?</p>
-        </div>
+        <a class="category" href="#shop">
+          <div class="symbol">⌨️</div>
+          <h3>Tastaturen</h3>
+          <p>Dein Setup, dein Style</p>
+        </a>
 
+        <a class="category" href="#shop">
+          <div class="symbol">🎧</div>
+          <h3>Headsets</h3>
+          <p>Sound ohne Kompromisse</p>
+        </a>
+
+        <a class="category" href="#shop">
+          <div class="symbol">🖥️</div>
+          <h3>Monitore</h3>
+          <p>Mehr sehen, mehr erleben</p>
+        </a>
+      </div>
     </div>
-</section>
+  </section>
 
-<section class="about" id="about">
-    <h2 class="section-title">Über KRYVEX</h2>
+  <section class="products" id="shop">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Unsere Auswahl</div>
+          <h2>FEATURED PRODUCTS</h2>
+        </div>
+        <p>Entdecke ausgewähltes Gaming-Zubehör.</p>
+      </div>
 
-    <p>
-        KRYVEX ist ein unabhängiges Gaming-Informationsprojekt.
-        Wir möchten Gaming-Technik verständlich erklären
-        und hilfreiche Informationen rund um Hardware,
-        Zubehör und Setups bereitstellen.
-        Die Website befindet sich im Aufbau.
-    </p>
-</section>
+      <div class="product-grid">
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=80" alt="Gaming Maus">
+          <div class="product-info">
+            <div class="product-tag">Gaming-Maus</div>
+            <h3>Precision Mouse</h3>
+            <p>Eine Maus für ein aufgeräumtes und modernes Gaming-Setup.</p>
+            <div class="product-bottom">
+              <span class="price">Preis folgt</span>
+              <button class="product-btn" type="button" onclick="addToCart()">Merken +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=800&q=80" alt="Gaming Tastatur">
+          <div class="product-info">
+            <div class="product-tag">Tastatur</div>
+            <h3>Mechanical Keyboard</h3>
+            <p>Mechanische Tastaturen für ein individuelles Setup.</p>
+            <div class="product-bottom">
+              <span class="price">Preis folgt</span>
+              <button class="product-btn" type="button" onclick="addToCart()">Merken +</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=800&q=80" alt="Gaming Headset">
+          <div class="product-info">
+            <div class="product-tag">Headset</div>
+            <h3>Gaming Headset</h3>
+            <p>Entdecke Headsets für dein nächstes Gaming-Erlebnis.</p>
+            <div class="product-bottom">
+              <span class="price">Preis folgt</span>
+              <button class="product-btn" type="button" onclick="addToCart()">Merken +</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ueber-uns">
+    <div class="container">
+      <div class="about-box">
+        <div>
+          <div class="eyebrow">Welcome to KRYVEX</div>
+          <h2>LEVEL UP YOUR SETUP.</h2>
+          <p>
+            KRYVEX ist dein Ausgangspunkt für Gaming-Equipment und Setup-Inspiration.
+            Wir möchten dir helfen, Zubehör zu entdecken und passende Produkte
+            für deine Bedürfnisse zu vergleichen.
+          </p>
+        </div>
+        <div class="about-art"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="newsletter">
+        <div class="eyebrow">Stay in the game</div>
+        <h2>WELCOME TO THE KRYVEX COMMUNITY.</h2>
+        <p>Hier entsteht dein neuer Anlaufpunkt für Gaming-Equipment.</p>
+        <a href="#shop" class="primary-btn">PRODUKTE ENTDECKEN</a>
+      </div>
+    </div>
+  </section>
 
 </main>
 
 <footer>
-    <div class="logo">KRYVEX</div>
-    <p>Gaming. Hardware. Technology.</p>
-    <p>
-        Informationen statt erfundener Produkttests.
-        Inhalte und Produktangaben werden vor einer Veröffentlichung geprüft.
-    </p>
-    <p>© 2026 KRYVEX</p>
+  <div class="container footer-content">
+    <div>
+      <div class="logo">KRYVEX<span>.</span></div>
+      <p>Gaming starts here.</p>
+    </div>
+    <div>
+      <a href="#shop">Shop</a> ·
+      <a href="#kategorien">Kategorien</a> ·
+      <a href="#ueber-uns">Über uns</a>
+    </div>
+    <div>© 2026 KRYVEX</div>
+  </div>
 </footer>
+
+<script>
+  let cartCount = 0;
+
+  function addToCart() {
+    cartCount++;
+    document.getElementById("cart-count").textContent = cartCount;
+  }
+</script>
 
 </body>
 </html>
