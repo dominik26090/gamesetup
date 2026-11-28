@@ -1,12 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>NEXORA GAMING – Dein Gaming-Guide</title>
-
-<meta name="description" content="NEXORA GAMING – Gaming-Technik, Hardware-Guides, Setup-Tipps und verständliche Produktvergleiche.">
+<title>KRYVEX – Gaming & Hardware</title>
+<meta name="description" content="KRYVEX: Gaming-Hardware, Setup-Guides und verständliche Technik-Ratgeber.">
 
 <style>
 * {
@@ -15,98 +15,113 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     font-family: Arial, sans-serif;
     background: #080d18;
-    color: #ffffff;
-    line-height: 1.6;
+    color: #f4f7ff;
+    line-height: 1.7;
 }
 
 header {
-    background: #101a2d;
-    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #0c1527;
+    border-bottom: 1px solid #203653;
+    padding: 18px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    border-bottom: 1px solid #243653;
+    gap: 15px;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: bold;
-    color: #48d8ff;
-    letter-spacing: 1px;
+    color: #48ddff;
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
 }
 
 nav a {
-    color: #ffffff;
+    color: #dce8f8;
     text-decoration: none;
-    margin-left: 22px;
-    font-size: 15px;
+    font-size: 14px;
 }
 
-nav a:hover {
-    color: #48d8ff;
-}
+nav a:hover { color: #48ddff; }
 
 .hero {
-    min-height: 480px;
-    padding: 110px 8%;
+    min-height: 540px;
+    padding: 120px 8%;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     background:
-        radial-gradient(circle at center, #18365a, #080d18 70%);
+        radial-gradient(ellipse at 50% 40%, #153b60 0%, #0b172b 45%, #080d18 80%);
+}
+
+.tag {
+    color: #48ddff;
+    border: 1px solid #28617b;
+    border-radius: 30px;
+    padding: 6px 16px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: 52px;
-    line-height: 1.2;
-    margin-bottom: 22px;
+    font-size: clamp(38px, 7vw, 68px);
+    line-height: 1.1;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
 }
 
-.hero h1 span {
-    color: #48d8ff;
-}
+.hero h1 span { color: #48ddff; }
 
 .hero p {
     max-width: 650px;
-    margin: auto;
-    color: #b9c7dc;
-    font-size: 18px;
+    color: #b6c6dc;
+    font-size: 17px;
 }
 
 .button {
     display: inline-block;
     margin-top: 32px;
-    padding: 15px 30px;
-    background: #48d8ff;
+    padding: 14px 28px;
+    background: #48ddff;
     color: #07101e;
     text-decoration: none;
     font-weight: bold;
-    border-radius: 8px;
+    border-radius: 7px;
     transition: 0.2s;
 }
 
 .button:hover {
-    background: #a0edff;
+    background: #a0efff;
     transform: translateY(-3px);
 }
 
-section {
-    padding: 75px 8%;
-}
+section { padding: 75px 8%; }
 
 .section-title {
-    font-size: 32px;
+    font-size: 31px;
     margin-bottom: 12px;
 }
 
 .section-description {
-    color: #aab9d0;
+    color: #aabbd2;
     margin-bottom: 35px;
     max-width: 700px;
 }
@@ -114,111 +129,77 @@ section {
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 24px;
+    gap: 22px;
 }
 
 .card {
-    background: #111d32;
-    padding: 28px;
-    border-radius: 13px;
-    border: 1px solid #263c5c;
+    background: #101d32;
+    border: 1px solid #233d5b;
+    border-radius: 12px;
+    padding: 27px;
     transition: 0.25s;
 }
 
 .card:hover {
-    transform: translateY(-6px);
-    border-color: #48d8ff;
+    transform: translateY(-5px);
+    border-color: #48ddff;
 }
 
 .icon {
-    font-size: 38px;
-    margin-bottom: 16px;
+    font-size: 36px;
+    margin-bottom: 13px;
 }
 
 .card h3 {
-    color: #48d8ff;
-    margin-bottom: 12px;
-    font-size: 20px;
+    color: #48ddff;
+    font-size: 19px;
+    margin-bottom: 10px;
 }
 
 .card p {
-    color: #b9c7dc;
-    font-size: 15px;
+    color: #b5c3d7;
+    font-size: 14px;
 }
 
 .card a {
     display: inline-block;
-    margin-top: 18px;
-    color: #48d8ff;
+    margin-top: 17px;
+    color: #48ddff;
     text-decoration: none;
     font-weight: bold;
 }
 
-.feature {
-    background: #0e1728;
-}
+.guides { background: #0d1728; }
 
 .about {
     text-align: center;
-    background: #101a2d;
+    background: #101d32;
 }
 
 .about p {
     max-width: 750px;
     margin: auto;
-    color: #b9c7dc;
+    color: #b5c3d7;
 }
 
 footer {
-    background: #050912;
     text-align: center;
     padding: 45px 8%;
-    border-top: 1px solid #243653;
-}
-
-footer .logo {
-    margin-bottom: 12px;
+    background: #050912;
+    border-top: 1px solid #203653;
 }
 
 footer p {
-    color: #9cabc2;
+    color: #8fa2bd;
+    font-size: 13px;
+    margin-top: 10px;
 }
 
-.disclaimer {
-    font-size: 12px;
-    margin-top: 22px;
-}
-
-@media(max-width: 650px) {
-    header {
-        justify-content: center;
-        gap: 18px;
-    }
-
-    nav {
-        text-align: center;
-    }
-
-    nav a {
-        margin: 0 8px;
-        font-size: 14px;
-    }
-
-    .hero {
-        padding: 85px 7%;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    .hero p {
-        font-size: 16px;
-    }
-
-    .section-title {
-        font-size: 27px;
-    }
+@media(max-width: 600px) {
+    header { justify-content: center; }
+    nav { justify-content: center; gap: 15px; }
+    .hero { padding: 90px 7%; }
+    section { padding: 60px 7%; }
 }
 </style>
 </head>
@@ -226,8 +207,7 @@ footer p {
 <body>
 
 <header>
-
-    <div class="logo">NEXORA GAMING</div>
+    <div class="logo">KRYVEX</div>
 
     <nav>
         <a href="#start">Start</a>
@@ -235,36 +215,32 @@ footer p {
         <a href="#ratgeber">Ratgeber</a>
         <a href="#about">Über uns</a>
     </nav>
-
 </header>
 
 <main>
 
 <section class="hero" id="start">
+    <div class="tag">GAMING · HARDWARE · TECHNOLOGY</div>
 
     <h1>
-        LEVEL UP YOUR<br>
-        <span>GAMING EXPERIENCE.</span>
+        UPGRADE YOUR<br>
+        <span>GAME.</span>
     </h1>
 
     <p>
-        Entdecke Gaming-Technik, Hardware und hilfreiche
-        Ratgeber. Wir helfen dir, dein Gaming-Setup besser
-        zu verstehen und die passende Technik zu finden.
+        Willkommen bei KRYVEX. Entdecke Gaming-Hardware,
+        verständliche Technik-Guides und hilfreiche
+        Informationen für dein perfektes Gaming-Setup.
     </p>
 
-    <a href="#kategorien" class="button">
-        ENTDECKE NEXORA
-    </a>
-
+    <a href="#kategorien" class="button">ENTDECKE KRYVEX</a>
 </section>
 
 <section id="kategorien">
-
     <h2 class="section-title">Entdecke unsere Kategorien</h2>
 
     <p class="section-description">
-        Alles, was du über modernes Gaming-Equipment wissen solltest.
+        Alles rund um Gaming-Equipment und moderne Hardware.
     </p>
 
     <div class="grid">
@@ -272,73 +248,53 @@ footer p {
         <div class="card">
             <div class="icon">🖱️</div>
             <h3>Gaming-Mäuse</h3>
-            <p>
-                Sensoren, DPI, Gewicht und weitere wichtige
-                Eigenschaften verständlich erklärt.
-            </p>
+            <p>Sensoren, DPI, Gewicht und wichtige Kaufkriterien verständlich erklärt.</p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">⌨️</div>
-            <h3>Gaming-Tastaturen</h3>
-            <p>
-                Mechanische Tastaturen, Switches und
-                wichtige Unterschiede kennenlernen.
-            </p>
+            <h3>Tastaturen</h3>
+            <p>Mechanische Tastaturen, Switches und verschiedene Bauarten kennenlernen.</p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">🎧</div>
-            <h3>Gaming-Headsets</h3>
-            <p>
-                Sound, Mikrofone und Tragekomfort:
-                Darauf kommt es bei Headsets an.
-            </p>
+            <h3>Headsets</h3>
+            <p>Sound, Mikrofone und Tragekomfort bei Gaming-Headsets verstehen.</p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">🖥️</div>
-            <h3>Gaming-Monitore</h3>
-            <p>
-                Hz, Auflösung und Reaktionszeit:
-                Die wichtigsten Monitor-Eigenschaften.
-            </p>
+            <h3>Monitore</h3>
+            <p>Hz, Auflösung und Reaktionszeit einfach erklärt.</p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">💻</div>
             <h3>Gaming-PCs</h3>
-            <p>
-                Grafikkarten, Prozessoren und Arbeitsspeicher
-                einfach erklärt.
-            </p>
+            <p>Grafikkarten, Prozessoren und Arbeitsspeicher kennenlernen.</p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">🪑</div>
             <h3>Gaming-Setups</h3>
-            <p>
-                Inspiration und Tipps für einen
-                gut organisierten Gaming-Platz.
-            </p>
+            <p>Ideen und Informationen für deinen Gaming-Platz.</p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
     </div>
-
 </section>
 
-<section class="feature" id="ratgeber">
-
-    <h2 class="section-title">Gaming-Wissen & Ratgeber</h2>
+<section class="guides" id="ratgeber">
+    <h2 class="section-title">Gaming-Wissen</h2>
 
     <p class="section-description">
-        Lerne die Technik hinter deinem Gaming-Erlebnis kennen.
+        Technik verstehen statt nur technische Begriffe lesen.
     </p>
 
     <div class="grid">
@@ -346,70 +302,46 @@ footer p {
         <div class="card">
             <div class="icon">⚡</div>
             <h3>Was bedeutet Hz?</h3>
-            <p>
-                Was unterscheidet 60 Hz, 144 Hz und 240 Hz?
-                Wir erklären die Bildwiederholrate.
-            </p>
+            <p>Was unterscheidet 60 Hz, 144 Hz und 240 Hz bei Monitoren?</p>
         </div>
 
         <div class="card">
             <div class="icon">🎯</div>
             <h3>Was ist DPI?</h3>
-            <p>
-                Erfahre, was DPI bei Gaming-Mäusen bedeutet
-                und wie es die Empfindlichkeit beeinflusst.
-            </p>
+            <p>Wie funktioniert die Empfindlichkeit einer Gaming-Maus?</p>
         </div>
 
         <div class="card">
             <div class="icon">🚀</div>
-            <h3>Was macht eine Grafikkarte?</h3>
-            <p>
-                Lerne die Aufgaben einer GPU kennen
-                und verstehe ihre Bedeutung beim Gaming.
-            </p>
+            <h3>Was macht eine GPU?</h3>
+            <p>Welche Aufgaben übernimmt eine Grafikkarte im Gaming-PC?</p>
         </div>
 
     </div>
-
 </section>
 
 <section class="about" id="about">
-
-    <h2 class="section-title">Willkommen bei NEXORA</h2>
+    <h2 class="section-title">Über KRYVEX</h2>
 
     <p>
-        NEXORA GAMING ist ein unabhängiges
-        Gaming-Informationsprojekt.
-
-        Unsere Mission ist es, Gaming-Technik
-        verständlich zu erklären und Spielern
-        bei der Orientierung rund um ihr Setup zu helfen.
-
-        Egal ob Anfänger oder erfahrener Gamer:
-        Hier findest du hilfreiche Informationen.
+        KRYVEX ist ein unabhängiges Gaming-Informationsprojekt.
+        Wir möchten Gaming-Technik verständlich erklären
+        und hilfreiche Informationen rund um Hardware,
+        Zubehör und Setups bereitstellen.
+        Die Website befindet sich im Aufbau.
     </p>
-
 </section>
 
 </main>
 
 <footer>
-
-    <div class="logo">NEXORA GAMING</div>
-
-    <p>Gaming. Technik. Dein Setup.</p>
-
-    <p class="disclaimer">
-        Diese Website befindet sich im Aufbau.
-        Es werden derzeit keine persönlichen Produkttests
-        oder Kaufempfehlungen behauptet.
+    <div class="logo">KRYVEX</div>
+    <p>Gaming. Hardware. Technology.</p>
+    <p>
+        Informationen statt erfundener Produkttests.
+        Inhalte und Produktangaben werden vor einer Veröffentlichung geprüft.
     </p>
-
-    <p class="disclaimer">
-        © 2026 NEXORA GAMING
-    </p>
-
+    <p>© 2026 KRYVEX</p>
 </footer>
 
 </body>
