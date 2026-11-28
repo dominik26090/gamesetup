@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>GameSetup – Gaming, Technik & Setups</title>
+<title>NEXORA GAMING – Dein Gaming-Guide</title>
 
-<meta name="description" content="GameSetup: Gaming-Guides, Technik-Tipps und hilfreiche Produktvergleiche für dein Gaming-Setup.">
+<meta name="description" content="NEXORA GAMING – Gaming-Technik, Hardware-Guides, Setup-Tipps und verständliche Produktvergleiche.">
 
 <style>
 * {
@@ -21,162 +21,178 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b1020;
+    background: #080d18;
     color: #ffffff;
     line-height: 1.6;
 }
 
 header {
-    background: #111a30;
+    background: #101a2d;
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 15px;
-    border-bottom: 1px solid #263653;
+    border-bottom: 1px solid #243653;
 }
 
 .logo {
-    font-size: 27px;
+    font-size: 25px;
     font-weight: bold;
-    color: #53d8ff;
+    color: #48d8ff;
+    letter-spacing: 1px;
 }
 
 nav a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
-    margin-left: 20px;
+    margin-left: 22px;
     font-size: 15px;
 }
 
 nav a:hover {
-    color: #53d8ff;
+    color: #48d8ff;
 }
 
 .hero {
-    padding: 100px 8%;
+    min-height: 480px;
+    padding: 110px 8%;
     text-align: center;
-    background: linear-gradient(135deg, #111a30, #172c50);
+    background:
+        radial-gradient(circle at center, #18365a, #080d18 70%);
 }
 
 .hero h1 {
-    font-size: 46px;
-    margin-bottom: 20px;
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
 }
 
 .hero h1 span {
-    color: #53d8ff;
+    color: #48d8ff;
 }
 
 .hero p {
-    color: #c2cce0;
     max-width: 650px;
     margin: auto;
+    color: #b9c7dc;
     font-size: 18px;
 }
 
 .button {
     display: inline-block;
-    margin-top: 30px;
-    padding: 14px 28px;
-    background: #53d8ff;
-    color: #07101f;
+    margin-top: 32px;
+    padding: 15px 30px;
+    background: #48d8ff;
+    color: #07101e;
     text-decoration: none;
     font-weight: bold;
     border-radius: 8px;
+    transition: 0.2s;
 }
 
 .button:hover {
-    background: #9ceaff;
+    background: #a0edff;
+    transform: translateY(-3px);
 }
 
 section {
-    padding: 65px 8%;
+    padding: 75px 8%;
 }
 
 .section-title {
-    font-size: 30px;
-    margin-bottom: 15px;
+    font-size: 32px;
+    margin-bottom: 12px;
 }
 
 .section-description {
-    color: #aab8d0;
-    margin-bottom: 30px;
+    color: #aab9d0;
+    margin-bottom: 35px;
+    max-width: 700px;
 }
 
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
+    gap: 24px;
 }
 
 .card {
-    background: #141f36;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #263653;
-    transition: 0.2s;
+    background: #111d32;
+    padding: 28px;
+    border-radius: 13px;
+    border: 1px solid #263c5c;
+    transition: 0.25s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    border-color: #53d8ff;
+    transform: translateY(-6px);
+    border-color: #48d8ff;
 }
 
-.card .icon {
-    font-size: 35px;
-    margin-bottom: 15px;
+.icon {
+    font-size: 38px;
+    margin-bottom: 16px;
 }
 
 .card h3 {
-    margin-bottom: 10px;
-    color: #53d8ff;
+    color: #48d8ff;
+    margin-bottom: 12px;
+    font-size: 20px;
 }
 
 .card p {
-    color: #b7c3d8;
+    color: #b9c7dc;
     font-size: 15px;
 }
 
 .card a {
     display: inline-block;
-    margin-top: 15px;
-    color: #53d8ff;
+    margin-top: 18px;
+    color: #48d8ff;
     text-decoration: none;
+    font-weight: bold;
 }
 
 .feature {
-    background: #111a30;
+    background: #0e1728;
+}
+
+.about {
+    text-align: center;
+    background: #101a2d;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #b9c7dc;
 }
 
 footer {
-    background: #080d19;
+    background: #050912;
     text-align: center;
-    padding: 35px 8%;
-    color: #9baac3;
-    border-top: 1px solid #263653;
+    padding: 45px 8%;
+    border-top: 1px solid #243653;
 }
 
-footer a {
-    color: #53d8ff;
-    text-decoration: none;
-    margin: 0 8px;
+footer .logo {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #9cabc2;
 }
 
 .disclaimer {
-    font-size: 13px;
-    margin-top: 20px;
-    color: #8795ad;
+    font-size: 12px;
+    margin-top: 22px;
 }
 
-@media (max-width: 600px) {
-    .hero h1 {
-        font-size: 34px;
-    }
-
+@media(max-width: 650px) {
     header {
         justify-content: center;
+        gap: 18px;
     }
 
     nav {
@@ -184,7 +200,24 @@ footer a {
     }
 
     nav a {
-        margin: 0 7px;
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 85px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 27px;
     }
 }
 </style>
@@ -193,34 +226,45 @@ footer a {
 <body>
 
 <header>
-    <div class="logo">🎮 GameSetup</div>
+
+    <div class="logo">NEXORA GAMING</div>
 
     <nav>
         <a href="#start">Start</a>
         <a href="#kategorien">Kategorien</a>
         <a href="#ratgeber">Ratgeber</a>
+        <a href="#about">Über uns</a>
     </nav>
+
 </header>
 
 <main>
 
 <section class="hero" id="start">
-    <h1>Dein Gaming-Setup.<br><span>Deine nächste Stufe.</span></h1>
+
+    <h1>
+        LEVEL UP YOUR<br>
+        <span>GAMING EXPERIENCE.</span>
+    </h1>
 
     <p>
-        Entdecke Gaming-Technik, hilfreiche Tipps und
-        verständliche Ratgeber. Wir helfen dir dabei,
-        dein Gaming-Erlebnis zu verbessern.
+        Entdecke Gaming-Technik, Hardware und hilfreiche
+        Ratgeber. Wir helfen dir, dein Gaming-Setup besser
+        zu verstehen und die passende Technik zu finden.
     </p>
 
-    <a href="#kategorien" class="button">Jetzt entdecken</a>
+    <a href="#kategorien" class="button">
+        ENTDECKE NEXORA
+    </a>
+
 </section>
 
 <section id="kategorien">
-    <h2 class="section-title">Unsere Kategorien</h2>
+
+    <h2 class="section-title">Entdecke unsere Kategorien</h2>
 
     <p class="section-description">
-        Alles rund um Gaming und die passende Technik.
+        Alles, was du über modernes Gaming-Equipment wissen solltest.
     </p>
 
     <div class="grid">
@@ -228,90 +272,144 @@ footer a {
         <div class="card">
             <div class="icon">🖱️</div>
             <h3>Gaming-Mäuse</h3>
-            <p>Erfahre mehr über Sensoren, DPI, Gewicht und wichtige Kaufkriterien.</p>
+            <p>
+                Sensoren, DPI, Gewicht und weitere wichtige
+                Eigenschaften verständlich erklärt.
+            </p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">⌨️</div>
-            <h3>Tastaturen</h3>
-            <p>Mechanische Tastaturen, Switches und wichtige Unterschiede erklärt.</p>
+            <h3>Gaming-Tastaturen</h3>
+            <p>
+                Mechanische Tastaturen, Switches und
+                wichtige Unterschiede kennenlernen.
+            </p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">🎧</div>
-            <h3>Headsets</h3>
-            <p>Worauf du bei Gaming-Sound, Mikrofon und Tragekomfort achten solltest.</p>
+            <h3>Gaming-Headsets</h3>
+            <p>
+                Sound, Mikrofone und Tragekomfort:
+                Darauf kommt es bei Headsets an.
+            </p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
         <div class="card">
             <div class="icon">🖥️</div>
-            <h3>Monitore</h3>
-            <p>Bildwiederholrate, Reaktionszeit und Auflösung einfach erklärt.</p>
+            <h3>Gaming-Monitore</h3>
+            <p>
+                Hz, Auflösung und Reaktionszeit:
+                Die wichtigsten Monitor-Eigenschaften.
+            </p>
+            <a href="#ratgeber">Mehr erfahren →</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Gaming-PCs</h3>
+            <p>
+                Grafikkarten, Prozessoren und Arbeitsspeicher
+                einfach erklärt.
+            </p>
+            <a href="#ratgeber">Mehr erfahren →</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🪑</div>
+            <h3>Gaming-Setups</h3>
+            <p>
+                Inspiration und Tipps für einen
+                gut organisierten Gaming-Platz.
+            </p>
             <a href="#ratgeber">Mehr erfahren →</a>
         </div>
 
     </div>
+
 </section>
 
 <section class="feature" id="ratgeber">
-    <h2 class="section-title">Gaming-Ratgeber</h2>
+
+    <h2 class="section-title">Gaming-Wissen & Ratgeber</h2>
 
     <p class="section-description">
-        Wissen, das dir bei deinem nächsten Gaming-Upgrade hilft.
+        Lerne die Technik hinter deinem Gaming-Erlebnis kennen.
     </p>
 
     <div class="grid">
 
         <div class="card">
             <div class="icon">⚡</div>
-            <h3>Was bedeutet Hz bei Monitoren?</h3>
-            <p>Wir erklären dir, was 60 Hz, 144 Hz und 240 Hz bedeuten und worin die Unterschiede liegen.</p>
+            <h3>Was bedeutet Hz?</h3>
+            <p>
+                Was unterscheidet 60 Hz, 144 Hz und 240 Hz?
+                Wir erklären die Bildwiederholrate.
+            </p>
         </div>
 
         <div class="card">
             <div class="icon">🎯</div>
-            <h3>Was ist DPI bei einer Maus?</h3>
-            <p>Erfahre, was DPI bedeutet und warum die Mausempfindlichkeit wichtig sein kann.</p>
+            <h3>Was ist DPI?</h3>
+            <p>
+                Erfahre, was DPI bei Gaming-Mäusen bedeutet
+                und wie es die Empfindlichkeit beeinflusst.
+            </p>
         </div>
 
         <div class="card">
-            <div class="icon">💻</div>
-            <h3>Gaming-PC verstehen</h3>
-            <p>CPU, GPU und RAM: Lerne die wichtigsten PC-Komponenten kennen.</p>
+            <div class="icon">🚀</div>
+            <h3>Was macht eine Grafikkarte?</h3>
+            <p>
+                Lerne die Aufgaben einer GPU kennen
+                und verstehe ihre Bedeutung beim Gaming.
+            </p>
         </div>
 
     </div>
+
 </section>
 
-<section>
-    <h2 class="section-title">Über GameSetup</h2>
+<section class="about" id="about">
 
-    <p class="section-description">
-        GameSetup ist ein unabhängiges Gaming-Informationsprojekt.
-        Unser Ziel ist es, Gaming-Technik verständlich zu erklären
-        und dir bei der Orientierung vor einem möglichen Kauf zu helfen.
+    <h2 class="section-title">Willkommen bei NEXORA</h2>
+
+    <p>
+        NEXORA GAMING ist ein unabhängiges
+        Gaming-Informationsprojekt.
+
+        Unsere Mission ist es, Gaming-Technik
+        verständlich zu erklären und Spielern
+        bei der Orientierung rund um ihr Setup zu helfen.
+
+        Egal ob Anfänger oder erfahrener Gamer:
+        Hier findest du hilfreiche Informationen.
     </p>
+
 </section>
 
 </main>
 
 <footer>
-    <div class="logo">🎮 GameSetup</div>
 
-    <p>Gaming-Wissen. Technik. Setups.</p>
+    <div class="logo">NEXORA GAMING</div>
+
+    <p>Gaming. Technik. Dein Setup.</p>
 
     <p class="disclaimer">
         Diese Website befindet sich im Aufbau.
-        Es handelt sich nicht um persönliche Produkttests.
-        Produktinformationen und Empfehlungen werden vor einer Veröffentlichung geprüft.
+        Es werden derzeit keine persönlichen Produkttests
+        oder Kaufempfehlungen behauptet.
     </p>
 
-    <p style="margin-top:20px;">
-        © 2026 GameSetup
+    <p class="disclaimer">
+        © 2026 NEXORA GAMING
     </p>
+
 </footer>
 
 </body>
